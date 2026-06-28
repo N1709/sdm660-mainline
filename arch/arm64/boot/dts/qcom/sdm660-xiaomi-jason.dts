@@ -124,6 +124,10 @@
 	firmware-name = "a512_zap.mbn";
 };
 
+&adsp {
+	firmware-name = "adsp_c8.mdt";
+};
+
 &blsp1_uart2 {
 	status = "okay";
 };
