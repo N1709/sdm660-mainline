@@ -12,6 +12,8 @@
 #include <dt-bindings/input/gpio-keys.h>
 #include <dt-bindings/pinctrl/qcom,pmic-gpio.h>
 
+/delete-node/ &adsp_region;
+
 / {
 	model = "Xiaomi Mi Note 3";
 	compatible = "xiaomi,jason", "qcom,sdm660";
@@ -34,6 +36,11 @@
 		#address-cells = <2>;
 		#size-cells = <2>;
 		ranges;
+
+		adsp_region: adsp@92a00000 {
+			reg = <0x0 0x92a00000 0x0 0x2200000>;
+			no-map;
+		};
 
 		ramoops@b0000000 {
 			compatible = "ramoops";
