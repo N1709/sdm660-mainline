@@ -42,6 +42,16 @@
 			no-map;
 		};
 
+		mba_region: mba@94c00000 {
+			reg = <0x0 0x94c00000 0x0 0x200000>;
+			no-map;
+		};
+
+		cdsp_region: cdsp@94a00000 {
+			reg = <0x00 0x94a00000 0x00 0x600000>;
+			no-map;
+		};
+
 		ramoops@b0000000 {
 			compatible = "ramoops";
 			reg = <0x0 0xb0000000 0x0 0x400000>;
