@@ -13,6 +13,8 @@
 #include <dt-bindings/pinctrl/qcom,pmic-gpio.h>
 
 /delete-node/ &adsp_region;
+/delete-node/ &cdsp_region;
+/delete-node/ &mba_region;
 
 / {
 	model = "Xiaomi Mi Note 3";
